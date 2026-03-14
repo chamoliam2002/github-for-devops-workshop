@@ -1,0 +1,17 @@
+git status
+   6 git add testing.py
+   7 git status
+   8 git rm --cached
+   9 git status
+  10 git rm --cached testing.py
+  11 git status
+  12 git add testing.py
+  13 git status
+  14 git commit -m "added testing files"
+  15 git status
+  16 rm testing.py
+  17 ls
+  18 git status
+  19 git restore testing.py
+
+
